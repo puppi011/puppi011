@@ -1,11 +1,5 @@
 
-<img width="735" height="533" alt="69dda2e0c16d2574e3c8baa20dcbfad4" src="https://github.com/user-attachments/assets/0a4b2399-65e9-4e8e-ac0f-756839444b13" />
-
-
-
-<img width="393" height="136" alt="1000006827" src="https://github.com/user-attachments/assets/67405812-7eef-4784-8596-5d845c971a84" />
-
-
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ 
- 
-𝗍ᥲkᥱᥒ һᥲ⍴⍴іᥣᥡ! 🐾
+<img width="540" height="42" alt="pink-a11" src="https://github.com/user-attachments/assets/1d732de9-cddf-4faf-bf3a-d3c1071c81f9" />
+<img width="99" height="56" alt="pink" src="https://github.com/user-attachments/assets/f52305ab-2336-487d-b93e-d2c668016d0d" />
+<img width="763" height="1204" alt="Untitled178_20261219155748" src="https://github.com/user-attachments/assets/61a4af0f-daff-4c88-b4e6-35f971f2893f" />
+ᝯׁ֒υׁׅtׁׅꫀׁׅܻׅ݊꯱tׁׅ ℘υׁׅ℘ ꫀׁׁׅܻׅ݊᥎ׁׅꫀׁׅܻ݊ꭈׁׅ   ♡
